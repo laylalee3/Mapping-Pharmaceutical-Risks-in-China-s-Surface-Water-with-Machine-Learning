@@ -617,7 +617,7 @@ df <- data[, c(target, features)]
 # ==============================================================================
 
 # Retain the original sample-weight calculation.
-weights <- 1 / (rank(df[[target]]) / nrow(df))
+weights <- (rank(df[[target]]) / nrow(df))
 weights <- weights / mean(weights)
 
 
